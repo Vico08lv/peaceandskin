@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "mainhand": {
+        "items": "#peaceandskin:peche_hivernale_canne"
+      },
+      "offhand": {
+        "items": [
+          "minecraft:flower_banner_pattern"
+        ],
+        "predicates": {
+          "minecraft:custom_data": "{Tags:[\"ph_skin\",\"texture_customisee\"]}"
+        }
+      }
+    }
+  }
+}

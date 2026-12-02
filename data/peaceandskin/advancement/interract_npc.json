@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "interact": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:interaction",
+            "nbt": "{Tags:[\"peaceandskin\"]}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "peaceandskin:menu"
+  }
+}

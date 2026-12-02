@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "mainhand": {
+        "items": "#peaceandskin:lcds_pierres"
+      },
+      "offhand": {
+        "items": [
+          "minecraft:diamond"
+        ],
+        "predicates": {
+					"minecraft:custom_data": "{Tags:[\"lcds_pierre\",\"texture_customisee\"]}"
+				}
+      }
+    }
+  }
+}

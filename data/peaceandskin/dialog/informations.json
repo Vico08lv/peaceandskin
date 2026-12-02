@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "Informations",
+    "color": "#B99AD7",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 300,
+      "contents": [
+        { "text": "Obtention\n", "color": "#7BAA8E", "bold": true },
+        { "text": "Les textures customisées s'obtiennent en donjon ou lors d'événements, en quantité limitée.\n\n", "color": "#E8DDF4", "bold": false },
+        { "text": "Utilisation\n", "color": "#7BAA8E", "bold": true },
+        { "text": "Elles s'appliquent à des objets, souvent des outils. La description des textures indique sur quels outils elles peuvent être appliquées.\n\n", "color": "#E8DDF4", "bold": false },
+        { "text": "Conditions\n", "color": "#7BAA8E", "bold": true },
+        { "text": "La texture doit être compatible avec l'objet et celui-ci ne doit pas déjà avoir de texture customisée appliquée.\n\n", "color": "#E8DDF4", "bold": false },
+        { "text": "Attention : irréversible\n", "color": "#B99AD7", "bold": true },
+        { "text": "La texture est consommée et l'objet ne pourra plus en recevoir de nouvelle.\n\n", "color": "#E8DDF4", "bold": false },
+        { "text": "Ce qui est conservé\n", "color": "#7BAA8E", "bold": true },
+        { "text": "Le nom, la description, les enchantements et les attributs de l'objet sont conservés. Une ligne de description est ajoutée pour indiquer la texture appliquée.", "color": "#E8DDF4", "bold": false }
+      ]
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Retour"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "peaceandskin:menu"
+    },
+    "width": 150
+  }
+}

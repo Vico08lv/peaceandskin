@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "peaceandskin:copy_lore",
+    "peaceandskin:copy_tags",
+    "peaceandskin:replace_custom_model_data"
+  ]
+}

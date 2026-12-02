@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:set_lore",
+  "mode": "append",
+  "entity": "this",
+  "lore": [
+    {
+      "source": "storage",
+      "storage": "minecraft:peaceandskin",
+      "nbt": "offhand.components.\"minecraft:lore\"[-2]",
+      "interpret": true
+    }
+  ]
+}

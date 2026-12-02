@@ -1,0 +1,290 @@
+{
+  "type": "minecraft:notice",
+  "title": { "text": "Liste des textures", "color": "#B99AD7", "bold": true },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:flower_banner_pattern", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [21005.0] },
+          "minecraft:custom_name": { "text": "Texture customisée ", "color": "#C4FDFF", "bold": true, "italic": false, "extra": [ { "text": "❄ ", "color": "white", "bold": false, "italic": false }, { "text": ": Canne à pêche Hivernale", "color": "#C4FDFF", "bold": true, "italic": false } ] },
+          "minecraft:lore": [
+            { "text": "Cet objet est une texture customisée qui", "color": "#4FC447", "italic": false },
+            { "text": "sera consommée après utilisation", "color": "#4FC447", "italic": false },
+            { "text": "Applicable sur : ", "color": "#9132AD", "extra": [ { "text": "canne à pêche", "bold": true, "color": "gold", "italic": false } ] },
+            " ",
+            { "text": "Pêche hivernale - Spécial", "color": "#1363BF", "italic": false },
+            { "text": "Texture customisée : Canne à pêche Hivernale", "color": "#C4FDFF", "bold": false, "italic": true },
+            { "text": "No", "bold": true, "color": "#B70D00", "extra": [ { "text": "ël ", "bold": true, "color": "#FFFFFF", "italic": false }, { "text": "20", "bold": true, "color": "#B70D00", "italic": false }, { "text": "21", "bold": true, "color": "#FFFFFF", "italic": false } ] }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Canne à pêche Hivernale", "color": "#C4FDFF", "bold": true }, { "text": "\nPêche Hivernale (Noël 2021)", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:flower_banner_pattern", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [822.0] },
+          "minecraft:custom_name": { "text": "Texture customisée : Pagaie", "color": "#5AA469", "bold": true, "italic": false },
+          "minecraft:lore": [
+            { "text": "Cet objet est une texture customisée qui", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "sera consommée après utilisation", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "Applicable sur : ", "color": "#9132AD", "bold": false, "italic": false, "extra": [ { "text": "épée en diamant, épée en netherite", "bold": true, "color": "gold", "italic": false } ] },
+            " ",
+            { "text": "Streak jour", "color": "#F6AE99", "bold": false, "italic": false, "extra": [ { "text": " 7", "bold": true, "color": "#BB6464", "italic": false } ] },
+            { "text": "Spécial - Été 2022", "color": "#F5F0BB", "bold": false, "italic": false },
+            { "text": "Texture customisée : Pagaie", "color": "#5AA469", "bold": false, "italic": true },
+            { "text": "Loterie du Hippie", "color": "dark_aqua", "bold": false, "italic": false }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Pagaie", "color": "#5AA469", "bold": true }, { "text": "\nLoterie du Hippie (Été 2022)", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:flower_banner_pattern", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [2022101.0] },
+          "minecraft:custom_name": { "text": "Texture customisée : Pioche chauve-souris", "color": "green", "bold": true, "italic": false },
+          "minecraft:lore": [
+            { "text": "Cet objet est une texture customisée qui", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "sera consommée après utilisation", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "Applicable sur : ", "color": "#9132AD", "bold": false, "italic": false, "extra": [ { "text": "pioche en netherite", "bold": true, "color": "gold", "italic": false } ] },
+            " ",
+            { "text": "■", "color": "green", "bold": false, "italic": false, "extra": [ { "text": " 32000 minerais verts déposés", "bold": false, "color": "#7D7A69", "italic": false } ] },
+            { "text": "Texture customisée : Pioche chauve-souris", "color": "green", "bold": false, "italic": true },
+            { "text": "Halloween 2022", "color": "#D45628", "bold": false, "italic": false }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Pioche chauve-souris", "color": "green", "bold": true }, { "text": "\nHalloween 2022", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:flower_banner_pattern", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [2022102.0] },
+          "minecraft:custom_name": { "text": "Texture customisée : Hachampignon", "color": "dark_purple", "bold": true, "italic": false },
+          "minecraft:lore": [
+            { "text": "Cet objet est une texture customisée qui", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "sera consommée après utilisation", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "Applicable sur : ", "color": "#9132AD", "bold": false, "italic": false, "extra": [ { "text": "hache en netherite", "bold": true, "color": "gold", "italic": false } ] },
+            " ",
+            { "text": "▼", "color": "dark_purple", "bold": false, "italic": false, "extra": [ { "text": " 25000 minerais violets déposés", "bold": false, "color": "#7D7A69", "italic": false } ] },
+            { "text": "Texture customisée : Hachampignon", "color": "dark_purple", "bold": false, "italic": true },
+            { "text": "Halloween 2022", "color": "#D45628", "bold": false, "italic": false }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Hachampignon", "color": "dark_purple", "bold": true }, { "text": "\nHalloween 2022", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:flower_banner_pattern", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [2022104.0] },
+          "minecraft:custom_name": { "text": "Texture customisée : Faux spectrale", "color": "red", "bold": true, "italic": false },
+          "minecraft:lore": [
+            { "text": "Cet objet est une texture customisée qui", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "sera consommée après utilisation", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "Applicable sur : ", "color": "#9132AD", "bold": false, "italic": false, "extra": [ { "text": "houe en netherite", "bold": true, "color": "gold", "italic": false } ] },
+            " ",
+            { "text": "▲", "color": "red", "bold": false, "italic": false, "extra": [ { "text": " 64000 minerais rouges déposés", "bold": false, "color": "#7D7A69", "italic": false } ] },
+            { "text": "Texture customisée : Faux spectrale", "color": "red", "bold": false, "italic": true },
+            { "text": "Halloween 2022", "color": "#D45628", "bold": false, "italic": false }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Faux spectrale", "color": "red", "bold": true }, { "text": "\nHalloween 2022", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:flower_banner_pattern", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [2022103.0] },
+          "minecraft:custom_name": { "text": "Texture customisée : Morsure du froid", "color": "aqua", "bold": true, "italic": false },
+          "minecraft:lore": [
+            { "text": "Cet objet est une texture customisée qui", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "sera consommée après utilisation", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "Applicable sur : ", "color": "#9132AD", "bold": false, "italic": false, "extra": [ { "text": "épée en netherite", "bold": true, "color": "gold", "italic": false } ] },
+            " ",
+            { "text": "◆", "color": "aqua", "bold": false, "italic": false, "extra": [ { "text": " 40000 minerais bleus déposés", "bold": false, "color": "#7D7A69", "italic": false } ] },
+            { "text": "Texture customisée : Morsure du froid", "color": "aqua", "bold": false, "italic": true },
+            { "text": "Halloween 2022", "color": "#D45628", "bold": false, "italic": false }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Morsure du froid", "color": "aqua", "bold": true }, { "text": "\nHalloween 2022", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:flower_banner_pattern", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [823.0] },
+          "minecraft:custom_name": { "text": "Texture customisée : Rateau", "color": "#21AD21", "bold": true, "italic": false },
+          "minecraft:lore": [
+            { "text": "Cet objet est une texture customisée qui", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "sera consommée après utilisation", "color": "#4FC447", "bold": false, "italic": false },
+            { "text": "Applicable sur : ", "color": "#9132AD", "bold": false, "italic": false, "extra": [ { "text": "houe en diamant, houe en netherite", "bold": true, "color": "gold", "italic": false } ] },
+            " ",
+            { "text": "Streak jour", "color": "#F6AE99", "bold": false, "italic": false, "extra": [ { "text": " 7", "bold": true, "color": "#BB6464", "italic": false } ] },
+            { "text": "Spécial - Été 2023", "color": "#F5F0BB", "bold": false, "italic": false },
+            { "text": "Texture customisée : Rateau", "color": "#21AD21", "bold": false, "italic": true },
+            { "text": "Loterie du Hippie", "color": "dark_aqua", "bold": false, "italic": false }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Rateau", "color": "#21AD21", "bold": true }, { "text": "\nLoterie du Hippie (Été 2023)", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [602.0] },
+          "minecraft:custom_name": { "text": "Saphir", "color": "blue", "bold": true, "italic": true },
+          "minecraft:lore": [
+            " ",
+            { "text": "Le saphir peut aider à calmer", "color": "dark_gray", "italic": true },
+            { "text": "les nerfs et à apaiser l'esprit.", "color": "dark_gray", "italic": true },
+            " ",
+            { "text": "Applicable à la station de textures", "color": "light_purple" },
+            { "text": "sur n'importe quel outil/arme en", "color": "light_purple" },
+            { "text": "diamant ou netherite.", "color": "light_purple" },
+            " ",
+            { "text": "✮✮✮", "color": "#FFFF99", "italic": false, "extra": [ { "text": "✩✩", "color": "gray" } ] },
+            { "text": "Texture customisée : Saphir", "color": "blue", "bold": false, "italic": true },
+            { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false, "extra": [ { "text": " Le", "color": "white", "bold": false, "italic": true }, { "text": " Casse", "color": "gold", "bold": false, "italic": true }, { "text": " Du", "color": "dark_aqua", "bold": false, "italic": true }, { "text": " Siècle ", "color": "gray", "bold": false, "italic": true }, { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false } ] }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Saphir", "color": "blue", "bold": true }, { "text": "\nDonjon : Le Casse Du Siècle", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [603.0] },
+          "minecraft:custom_name": { "text": "Rubis", "color": "#FF3366", "bold": true, "italic": true },
+          "minecraft:lore": [
+            " ",
+            { "text": "Le rubis a le pouvoir de", "color": "dark_gray", "italic": true },
+            { "text": "combattre les hémorragies.", "color": "dark_gray", "italic": true },
+            " ",
+            { "text": "Applicable à la station de textures", "color": "light_purple" },
+            { "text": "sur n'importe quel outil/arme en", "color": "light_purple" },
+            { "text": "diamant ou netherite.", "color": "light_purple" },
+            " ",
+            { "text": "✮✮✮", "color": "#FFFF99", "italic": false, "extra": [ { "text": "✩✩", "color": "gray" } ] },
+            { "text": "Texture customisée : Rubis", "color": "#FF3366", "bold": false, "italic": true },
+            { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false, "extra": [ { "text": " Le", "color": "white", "bold": false, "italic": true }, { "text": " Casse", "color": "gold", "bold": false, "italic": true }, { "text": " Du", "color": "dark_aqua", "bold": false, "italic": true }, { "text": " Siècle ", "color": "gray", "bold": false, "italic": true }, { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false } ] }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Rubis", "color": "#FF3366", "bold": true }, { "text": "\nDonjon : Le Casse Du Siècle", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [604.0] },
+          "minecraft:custom_name": { "text": "Kunzite", "color": "#FFCCFF", "bold": true, "italic": true },
+          "minecraft:lore": [
+            " ",
+            { "text": "La kunzite a le pouvoir de", "color": "dark_gray", "italic": true },
+            { "text": "neutraliser les ondes négatives.", "color": "dark_gray", "italic": true },
+            " ",
+            { "text": "Applicable à la station de textures", "color": "light_purple" },
+            { "text": "sur n'importe quel outil/arme en", "color": "light_purple" },
+            { "text": "diamant ou netherite.", "color": "light_purple" },
+            " ",
+            { "text": "✮✮✮", "color": "#FFFF99", "italic": false, "extra": [ { "text": "✩✩", "color": "gray" } ] },
+            { "text": "Texture customisée : Kunzite", "color": "#FFCCFF", "bold": false, "italic": true },
+            { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false, "extra": [ { "text": " Le", "color": "white", "bold": false, "italic": true }, { "text": " Casse", "color": "gold", "bold": false, "italic": true }, { "text": " Du", "color": "dark_aqua", "bold": false, "italic": true }, { "text": " Siècle ", "color": "gray", "bold": false, "italic": true }, { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false } ] }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Kunzite", "color": "#FFCCFF", "bold": true }, { "text": "\nDonjon : Le Casse Du Siècle", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [605.0] },
+          "minecraft:custom_name": { "text": "Jade", "color": "#66CC99", "bold": true, "italic": true },
+          "minecraft:lore": [
+            " ",
+            { "text": "Le jade permet de nous détacher", "color": "dark_gray", "italic": true },
+            { "text": "du jugement des autres.", "color": "dark_gray", "italic": true },
+            " ",
+            { "text": "Applicable à la station de textures", "color": "light_purple" },
+            { "text": "sur n'importe quel outil/arme en", "color": "light_purple" },
+            { "text": "diamant ou netherite.", "color": "light_purple" },
+            " ",
+            { "text": "✮✮✮", "color": "#FFFF99", "italic": false, "extra": [ { "text": "✩✩", "color": "gray" } ] },
+            { "text": "Texture customisée : Jade", "color": "#66CC99", "bold": false, "italic": true },
+            { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false, "extra": [ { "text": " Le", "color": "white", "bold": false, "italic": true }, { "text": " Casse", "color": "gold", "bold": false, "italic": true }, { "text": " Du", "color": "dark_aqua", "bold": false, "italic": true }, { "text": " Siècle ", "color": "gray", "bold": false, "italic": true }, { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false } ] }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Jade", "color": "#66CC99", "bold": true }, { "text": "\nDonjon : Le Casse Du Siècle", "color": "#E8DDF4", "bold":false } ] }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond", "count": 1,
+        "components": {
+          "minecraft:custom_model_data": { "floats": [601.0] },
+          "minecraft:custom_name": { "text": "Citrine", "color": "#FFCC66", "bold": true, "italic": true },
+          "minecraft:lore": [
+            " ",
+            { "text": "La citrine renforce la confiance", "color": "dark_gray", "italic": true },
+            { "text": "en soi et l'estime de soi.", "color": "dark_gray", "italic": true },
+            " ",
+            { "text": "Applicable à la station de textures", "color": "light_purple" },
+            { "text": "sur n'importe quel outil/arme en", "color": "light_purple" },
+            { "text": "diamant ou netherite.", "color": "light_purple" },
+            " ",
+            { "text": "✮✮✮", "color": "#FFFF99", "italic": false, "extra": [ { "text": "✩✩", "color": "gray" } ] },
+            { "text": "Texture customisée : Citrine", "color": "#FFCC66", "bold": false, "italic": true },
+            { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false, "extra": [ { "text": " Le", "color": "white", "bold": false, "italic": true }, { "text": " Casse", "color": "gold", "bold": false, "italic": true }, { "text": " Du", "color": "dark_aqua", "bold": false, "italic": true }, { "text": " Siècle ", "color": "gray", "bold": false, "italic": true }, { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false } ] }
+          ]
+        }
+      },
+      "show_decorations": true, "show_tooltip": true,
+      "description": { "width": 200, "contents": [ { "text": "Citrine", "color": "#FFCC66", "bold": true }, { "text": "\nDonjon : Le Casse Du Siècle", "color": "#E8DDF4", "bold":false } ] }
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Retour"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "peaceandskin:menu"
+    },
+    "width": 150
+  }
+}

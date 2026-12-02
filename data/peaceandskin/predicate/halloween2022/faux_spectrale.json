@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "mainhand": {
+        "items": "#peaceandskin:halloween2022/halloween2022_faux_spectrale"
+      },
+      "offhand": {
+        "items": [
+          "minecraft:flower_banner_pattern"
+        ],
+        "predicates": {
+					"minecraft:custom_data": "{Tags:[\"halloween2022_faux_spectrale\",\"texture_customisee\"]}"
+				}
+      }
+    }
+  }
+}

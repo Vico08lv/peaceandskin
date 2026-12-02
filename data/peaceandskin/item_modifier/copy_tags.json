@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:copy_custom_data",
+  "source": {
+    "type": "minecraft:storage",
+    "source": "minecraft:peaceandskin"
+  },
+  "ops": [
+    {
+      "source": "offhand.components.\"minecraft:custom_data\".Tags[]",
+      "target": "Tags",
+      "op": "append"
+    }
+  ]
+}

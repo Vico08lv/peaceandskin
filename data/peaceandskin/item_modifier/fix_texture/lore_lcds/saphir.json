@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_lore",
+      "mode": "replace_section",
+      "offset": 9,
+      "size": 1,
+      "lore": [
+        {
+      "text": "Texture customisée : Saphir",
+      "color": "blue",
+      "bold": false,
+      "italic": true
+    }
+      ]
+    },
+    "peaceandskin:fix_texture/lore_lcds/lcds"
+  ]
+}

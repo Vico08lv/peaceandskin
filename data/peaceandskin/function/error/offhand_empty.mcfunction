@@ -1,0 +1,1 @@
+return run tellraw @s ["",{"text":"[PeaceAndSkin] ","color":"#B99AD7"},{"text":"Tu n'as pas de texture en main secondaire. Consulte les informations pour avoir de l'aide.","color":"#BFE4C8"}]

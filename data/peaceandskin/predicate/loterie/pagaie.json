@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "mainhand": {
+        "items": "#peaceandskin:loterie/pagaie"
+      },
+      "offhand": {
+        "items": [
+          "minecraft:flower_banner_pattern"
+        ],
+        "predicates": {
+          "minecraft:custom_data": "{Tags:[\"texture_customisee\",\"loterie_pagaie\"]}"
+        }
+      }
+    }
+  }
+}

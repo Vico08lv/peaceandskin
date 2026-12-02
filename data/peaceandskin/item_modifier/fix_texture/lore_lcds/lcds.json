@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:set_lore",
+  "mode": "append",
+  "lore": [
+    {
+      "text": "💎",
+      "color": "#00CCFF",
+      "bold": true,
+      "italic": false,
+      "extra": [
+        { "text": " Le", "color": "white", "bold": false, "italic": true },
+        { "text": " Casse", "color": "gold", "bold": false, "italic": true },
+        { "text": " Du", "color": "dark_aqua", "bold": false, "italic": true },
+        { "text": " Siècle ", "color": "gray", "bold": false, "italic": true },
+        { "text": "💎", "color": "#00CCFF", "bold": true, "italic": false }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+return run tellraw @s ["",{"text":"[PeaceAndSkin] ","color":"#B99AD7"},{"text":"Une erreur est survenue, impossible d'appliquer la texture. Merci de réessayer.","color":"#BFE4C8"}]

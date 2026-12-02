@@ -1,0 +1,1 @@
+return run tellraw @s ["",{"text":"[PeaceAndSkin] ","color":"#B99AD7"},{"text":"Tes objets tenus dans les mains principale et secondaire doivent être en un seul exemplaire.","color":"#BFE4C8"}]

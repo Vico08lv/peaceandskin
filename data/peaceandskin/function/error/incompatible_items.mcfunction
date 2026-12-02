@@ -1,0 +1,1 @@
+return run tellraw @s ["",{"text":"[PeaceAndSkin] ","color":"#B99AD7"},{"text":"Cette texture n'est pas compatible avec cet objet.","color":"#BFE4C8"}]

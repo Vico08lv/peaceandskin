@@ -1,0 +1,166 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Peace And Skin",
+    "color": "#B99AD7",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 400,
+      "contents": {
+        "text": "Personnalise tes outils avec une texture unique !",
+        "color": "#BFE4C8"
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:netherite_axe",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": {
+            "text": "Ma hache"
+          },
+          "minecraft:enchantments": {
+            "minecraft:efficiency": 3
+          }
+        }
+      },
+      "show_decorations": true,
+      "show_tooltip": true,
+      "description": {
+        "width": 200,
+        "contents": [
+          { "text": "Étape 1\n", "color": "#7BAA8E", "bold": true },
+          { "text": "Place l'objet à personnaliser en ", "color": "#BFE4C8", "bold": false },
+          { "text": "main principale", "color": "#BFE4C8", "bold": false, "underlined": true }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:flower_banner_pattern",
+        "count": 1,
+        "components": {
+          "minecraft:lore": [
+            { "italic": false, "text": "Cet objet est une texture customisée qui", "bold": false, "color": "#4FC447" },
+            { "italic": false, "text": "sera consommée après utilisation", "bold": false, "color": "#4FC447" },
+            {
+              "italic": false,
+              "text": "Applicable sur : ",
+              "bold": false,
+              "color": "#9132AD",
+              "extra": [
+                { "italic": false, "text": "hache en netherite", "bold": true, "color": "gold" }
+              ]
+            },
+            " ",
+            { "italic": true, "text": "Texture customisée : Hachampignon", "bold": false, "color": "dark_purple" },
+            { "italic": false, "text": "Halloween 2022", "bold": false, "color": "#D45628" }
+          ],
+          "minecraft:custom_name": {
+            "italic": false,
+            "text": "Texture customisée : Hachampignon",
+            "bold": true,
+            "color": "dark_purple"
+          },
+          "minecraft:custom_model_data": {
+            "floats": [2022102.0]
+          },
+          "minecraft:custom_data": {
+            "Tags": ["texture_customisee", "halloween2022_hachampignon"]
+          }
+        }
+      },
+      "show_decorations": true,
+      "show_tooltip": true,
+      "description": {
+        "width": 200,
+        "contents": [
+          { "text": "Étape 2\n", "color": "#7BAA8E", "bold": true },
+          { "text": "Place la texture en ", "color": "#BFE4C8", "bold": false },
+          { "text": "main secondaire", "color": "#BFE4C8", "bold": false, "underlined": true }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:netherite_axe",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": {
+            "text": "Ma hache"
+          },
+          "minecraft:enchantments": {
+            "minecraft:efficiency": 3
+          },
+          "minecraft:custom_model_data": {
+            "floats": [2022102.0]
+          },
+          "minecraft:custom_data": {
+            "Tags": ["texture_customisee", "halloween2022_hachampignon"]
+          },
+          "minecraft:lore": [
+            { "italic": true, "text": "Texture customisée : Hachampignon", "bold": false, "color": "dark_purple" }
+          ]
+        }
+      },
+      "show_decorations": true,
+      "show_tooltip": true,
+      "description": {
+        "width": 200,
+        "contents": [
+          { "text": "Étape 3\n", "color": "#7BAA8E", "bold": true },
+          { "text": "Clique sur [Appliquer une texture]", "color": "#BFE4C8", "bold": false }
+        ]
+      }
+    }
+  ],
+  "columns": 2,
+  "actions": [
+  {
+    "label": {
+      "text": "Informations",
+      "color": "#B99AD7"
+    },
+    "width": 150,
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "peaceandskin:informations"
+    }
+  },
+  {
+    "label": {
+      "text": "Liste des textures",
+      "color": "#B99AD7"
+    },
+    "width": 150,
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "peaceandskin:texture_list"
+    }
+  },
+  {
+    "label": {
+      "text": "Appliquer une texture",
+      "color": "#7BAA8E"
+    },
+    "width": 150,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger peaceandskin_trigger set 1"
+    }
+  }
+],
+  "exit_action": {
+    "label": {
+      "text": "Quitter",
+      "color": "#E8DDF4"
+    },
+    "width": 150
+  }
+}

@@ -1,0 +1,1 @@
+return run tellraw @s ["",{"text":"[PeaceAndSkin] ","color":"#B99AD7"},{"text":"Ton objet possède déjà une texture customisée, tu ne peux pas la changer.","color":"#BFE4C8"}]
